@@ -1,0 +1,22 @@
+{
+  "name": "evangadi_forum",
+  "version": "1.0.0",
+  "description": "-- USERS\r CREATE TABLE users (\r   userid INT(20) NOT NULL AUTO_INCREMENT,\r   username VARCHAR(20) NOT NULL UNIQUE,\r   firstname VARCHAR(20) NOT NULL,\r   lastname VARCHAR(20) NOT NULL,\r   email VARCHAR(150) NOT NULL UNIQUE,\r   password VARCHAR(255) NOT NULL,\r   PRIMARY KEY (userid)\r );",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/goodthinker9/Evangadi-Forum.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/goodthinker9/Evangadi-Forum/issues"
+  },
+  "homepage": "https://github.com/goodthinker9/Evangadi-Forum#readme",
+  "dependencies": {
+    "mysql2": "^3.17.2"
+  }
+}
