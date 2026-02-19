@@ -1,5 +1,5 @@
 const express=require('express')
-const { register,login,checkUser } = require('../controller/userController.jsx')
+const { register,login,checkUser } = require('../controller/userController.js')
 
 const router =express.Router()
 
