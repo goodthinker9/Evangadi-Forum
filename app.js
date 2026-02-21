@@ -5,7 +5,9 @@ const authMiddleware=require('./middleware/authMiddleware')
 const userRoutes=require('./routes/userRoutes')
 const questionRoute=require("./routes/questionRoute")
 const port=5500;
+const cors =require("cors")
 
+app.use(cors());
 //db cnnection
 const dbConnection=require('./db/dbConfig')
 

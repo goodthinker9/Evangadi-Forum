@@ -68,7 +68,7 @@ async function login(req, res) {
     const userid = user[0].userid;
     const token = jwt.sign({ username, userid }, process.env.JWT_SECRET, { expiresIn: "30d" })
 
-    return res.status(StatusCodes.OK).json({ msg: "user login successful", token })
+    return res.status(StatusCodes.OK).json({ msg: "user login successful", token,username })
 
   } catch (error) {
     console.log(error.message)
